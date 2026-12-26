@@ -1,0 +1,12 @@
+body { margin: 24px; }
+.main-title { font: 36px Arial, sans-serif; text-align: center; text-transform: uppercase; }
+.section-title { font: 24px Georgia, serif; letter-spacing: 2px; }
+.text-one { font: 18px/1.8 "Times New Roman", serif; text-align: justify; }
+.text-two { font-size: 16px; font-weight: bold; font-style: italic; word-spacing: 6px; }
+.text-three { font-size: 20px; letter-spacing: 3px; text-transform: capitalize; text-align: right; }
+.main-link { font: 18px Verdana, sans-serif; text-decoration: underline overline; }
+.pre-text { white-space: pre; }
+.box { width: 100%; height: 150px; }
+.box-one { background-color: #b2d7cc; }
+.box-two { background-image: url("landscape.svg"); background-repeat: no-repeat; background-position: center; background-size: cover; }
+.box-three { box-sizing: border-box; padding: 25px; background-image: url("pattern.svg"); background-repeat: repeat; background-attachment: fixed; background-origin: content-box; background-clip: content-box; }
