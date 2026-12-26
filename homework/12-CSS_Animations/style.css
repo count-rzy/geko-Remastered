@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 32px 20px; background: radial-gradient(ellipse at top, #29394e, #101925 70%); color: #edf3fb; font-family: Arial, sans-serif; }
+main { max-width: 600px; text-align: center; }
+h1 { margin: 0 0 12px; font-size: 30px; }
+.intro, .timing { color: #a9bbcf; line-height: 1.7; }
+.scene { display: grid; justify-items: center; margin: 30px 0; }
+.traffic-light { position: relative; display: grid; grid-template-columns: 1fr; gap: 20px; padding: 24px; border: 3px solid #46505d; border-radius: 32px; background: linear-gradient(110deg, #303946, #151b23 55%, #202a35); box-shadow: inset 3px 3px 6px #ffffff12, inset -5px -5px 10px #0008, 12px 18px 35px #0006; }
+.lamp { width: 100px; height: 100px; border: 7px solid #090e15; border-radius: 50%; background-color: #171f2a; background-image: repeating-linear-gradient(0deg, transparent 0 3px, #0002 3px 5px); box-shadow: inset 0 4px 12px #000a; animation-duration: 20s; animation-timing-function: steps(1, end); animation-iteration-count: infinite; }
+.red { animation-name: red-cycle; }
+.yellow { animation-name: yellow-cycle; }
+.green { animation-name: green-cycle; }
+.pole { width: 25px; height: 85px; background: linear-gradient(90deg, #18212d, #536173, #1a2431); }
+.base { width: 130px; height: 20px; border-radius: 50% 50% 5px 5px; background: #354355; box-shadow: 0 12px 22px #0005; }
+/* 0–7s red; 7–9s red + yellow; 9–15s green;
+   15–18s green blinking at one blink per second; 18–20s yellow.
+   The 100% boundary returns directly to red at the start of the next cycle. */
+@keyframes red-cycle {
+  0%, 100% { background-color: #ff3c42; box-shadow: inset 0 0 20px #ff9496, 0 0 25px #ff3c4280, 0 0 60px #ff3c4238; }
+  45% { background-color: #171f2a; box-shadow: inset 0 4px 12px #000a; }
+}
+@keyframes yellow-cycle {
+  0%, 45%, 100% { background-color: #171f2a; box-shadow: inset 0 4px 12px #000a; }
+  35%, 90% { background-color: #ffd33f; box-shadow: inset 0 0 20px #fff0a6, 0 0 25px #ffd33f80, 0 0 60px #ffd33f38; }
+}
+@keyframes green-cycle {
+  0%, 77.5%, 82.5%, 87.5%, 90%, 100% { background-color: #171f2a; box-shadow: inset 0 4px 12px #000a; }
+  45%, 75%, 80%, 85% { background-color: #30df83; box-shadow: inset 0 0 20px #9effcb, 0 0 25px #30df8380, 0 0 60px #30df8338; }
+}
