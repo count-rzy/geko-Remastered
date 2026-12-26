@@ -1,0 +1,6 @@
+name = input()
+surname = input()
+age = int(input())
+print(f"Անուն: {name}")
+print(f"Ազգանուն: {surname}")
+print(f"Տարիք: {age}")
