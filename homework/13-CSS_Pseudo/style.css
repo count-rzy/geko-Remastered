@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #252b32; }
+.board { width: 90vmin; height: 90vmin; display: grid; grid-template-rows: repeat(8, 1fr); box-shadow: 0 0 0 2px #111, 0 12px 35px #0006; }
+.rank { display: grid; grid-template-columns: repeat(8, 1fr); min-height: 0; }
+.square { display: grid; place-items: center; position: relative; background: #fff; color: #000; cursor: default; }
+/* Alternate light/dark squares with pseudo classes. */
+.rank:nth-child(odd) .square:nth-child(even),
+.rank:nth-child(even) .square:nth-child(odd) { background: #c2c2c2; }
+/* Unicode pieces are rendered by a pseudo element; no images are used. */
+.square[data-piece]::before { content: attr(data-piece); font-family: "DejaVu Sans", "Segoe UI Symbol", "Arial Unicode MS", serif; font-size: 9vmin; line-height: 1; user-select: none; }
+.square[data-piece]:hover { cursor: grab; }
+.square[data-piece]:active { cursor: grabbing; }
+.square[data-piece]:focus-visible { outline: 3px solid #2672c9; outline-offset: -3px; z-index: 1; }
