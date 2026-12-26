@@ -1,0 +1,21 @@
+{
+  "name": "22-react-redux-movie-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.8",
+    "@reduxjs/toolkit": "2.17.0",
+    "react-redux": "9.3.3"
+  },
+  "devDependencies": {
+    "vite": "8.4.6"
+  }
+}
