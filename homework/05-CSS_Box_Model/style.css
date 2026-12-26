@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f1f5f9; color: #172337; }
+#site-header { background: #152d46; color: white; padding: 24px; }
+nav { margin-top: 14px; font-weight: bold; }
+nav a { color: #d8efff; margin-right: 18px; }
+nav a[target="_blank"] { color: #ffcf78; }
+main { padding: 24px; }
+.card { width: min(100%, 400px); margin: 0 0 20px; padding: 20px; border: 2px solid #9bacc1; border-radius: 12px; background: white; }
+.card h2, .card p { margin-bottom: 12px; }
+.card[data-type="featured"] { border-color: #2767b4; background: #e4f1ff; }
+form { margin-top: 16px; } input { display: block; width: min(100%, 400px); padding: 10px; margin-bottom: 10px; border: 1px solid #8698ad; border-radius: 4px; }
+input[type="password"] { border-color: #8258ac; background: #f7f0ff; }
+button { padding: 10px 20px; border: 2px solid #152d46; background: #152d46; color: white; cursor: pointer; }
+button:hover { background: #2d679e; }
+footer { padding: 24px; }
